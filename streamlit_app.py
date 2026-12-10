@@ -28,7 +28,7 @@ if ingredient_list:
 
     for fruit_chossen in ingredient_list:
         ingredients_string += fruit_chossen + ' '
-        smoothiefroot_response = requests.get("https://my.smoothiefroot.com/api/fruit/" + fruit_chossen +")
+        smoothiefroot_response = requests.get("https://my.smoothiefroot.com/api/fruit/" + fruit_chossen)
         df = st.dataframe(data=smoothiefroot_response.json(), use_container_width=True)
 
     #st.write(ingredients_string)
